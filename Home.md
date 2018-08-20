@@ -38,4 +38,5 @@ Several things.
 * A working Discord bot token in the OAuth.txt file
 * All python libraries listed in the "For core functionality" import section are required for the bot to run
 * Libraries listed in the "For commands" import section are needed for one or more of the commands
-* A MySQL database is required to hold information for lists, bestGirl, tags, and other commands
+* A MySQL database is required to hold information for _lists_, _bestGirl_, _tags_, and other commands
+* The folder of sound files is necessary for _say_, as is the opus library
