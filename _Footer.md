@@ -1,0 +1,1 @@
+![SuitsBot Logo](https://i.imgur.com/itObadx.png) - 2018
