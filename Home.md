@@ -1,2 +1,7 @@
 # Welcome to the SuitsBot wiki!
-![SuitsBot Logo](https://i.imgur.com/itObadx.png)
+
+***
+
+## What is SuitsBot?
+
+SuitsBot is a Python-based Discord Bot written using the [Rapptz's Discord.py Library](https://github.com/Rapptz/discord.py)
