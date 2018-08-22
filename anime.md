@@ -29,7 +29,6 @@ anime, ani, Anime, animu, aniem, anilist, AniList
 * **Character class** - Custom datatype class included in bot's main file
 
 ## Related methods
-Methods outside the command or dependancies that this command requires
 * `load Synonyms()` - Loads synonyms from database at startup
 * `trimToLenth()` - Used in `Anime` class to protect against exceeding size limits for embeds
 * `stripCommand()` - Needed for parsing subcommands
