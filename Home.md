@@ -32,7 +32,7 @@ SuitsBot also has several hidden commands:
 I'm glad you asked
 * Automatically present links to subreddits when they are mentioned in chat (e.g. 'I found this on /r/programmerhumor')
 * Track the frequency of swearing for each user, purely for the sake of information
-* Provide high-fives
+* Provides high-fives
 
 ## Can I steal SuitsBot?
 Of course. Individual chunks of code like individual commands or 3rd party API usage can be taken for educational or not-for-profit reasons, but please provide some form of attribution in your documentation if you copy the majority of the bot's codebase unedited or host a clone on your own server
