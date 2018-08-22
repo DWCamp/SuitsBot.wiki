@@ -13,7 +13,7 @@ hello, hi, hey
 * **random library** - Required by `returnRandomElement()`
 
 ## Related methods
-* `returnRandomElement()` - Used to randomize the responses
+* `returnRandomElement()` - Used to randomize the response
 
 ## Examples
 * `!hello` - Says hello to the bot
