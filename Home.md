@@ -6,7 +6,7 @@ SuitsBot is a Python-based Discord Bot written using the [Rapptz's Discord.py Li
 
 ## What are SuitsBot's commands?
 SuitsBot contains 16 public commands:
-1. **help** - Responds with a long message explaining the bot's purpose and available commands
+1. **[help](https://github.com/DWCamp/SuitsBot/wiki/help)** - Responds with a long message explaining the bot's purpose and available commands
 1. **aes** - Takes in text below 25 characters in length and repeats it back in all-caps, bolded, printed horizontally and vertically, with spaces in between each character
 1. **anime** - Searches AniList.co's database for information about a show or character
 1. **bestGirl** - A short cut to a user's 'BestGirl' list. Has all the same functionality as 'list'
