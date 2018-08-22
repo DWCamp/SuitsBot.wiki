@@ -4,7 +4,7 @@
 Says things in voice
 
 ## Description
-The bot will join the command issuer's voice channel (if not already in it) and play the audio clip referenced. These clips range from the soviet national anthem to Overwatch hero voice lines (Ever get that feeling of deja vu?). Two clips cannot play over each other. 
+The bot will join the command issuer's voice channel (if not already in it) and play the audio clip referenced. These clips range from the soviet national anthem to Overwatch hero voice lines (Ever get that feeling of deja vu?). Two clips cannot play over each other. If all members leave a voice channel, the bot will leave as well
 
 ## Subcommands
 * `-help` - Shows the help embed
