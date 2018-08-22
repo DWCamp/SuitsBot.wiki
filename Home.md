@@ -35,7 +35,7 @@ I'm glad you asked
 * Provide high-fives
 
 ## Can I steal SuitsBot?
-Of course. Individual chunks of code like individual commands or 3rd party API usage can be taken for educational or not-for-profit reasons, but please provide some form of attribution if you copy the majority of the bot's codebase unedited
+Of course. Individual chunks of code like individual commands or 3rd party API usage can be taken for educational or not-for-profit reasons, but please provide some form of attribution in your documentation if you copy the majority of the bot's codebase unedited or host a clone on your own server
 
 ## What does this bot need to run besides its source code?
 Several things.
