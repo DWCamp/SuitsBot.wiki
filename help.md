@@ -16,6 +16,6 @@ None.
 None.
 
 ## Examples
-`!help`
+`!help` - Brings up the list of commands
 
-`!help aes`
+`!help aes` - Shows help message for the 'aes' command
