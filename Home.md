@@ -1,5 +1,4 @@
 # Welcome to the SuitsBot FAQ
-***
 
 ## What is SuitsBot?
 SuitsBot is a Python-based Discord Bot written using the [Rapptz's Discord.py Library](https://github.com/Rapptz/discord.py). It's primary function is to add color to server conversations through call-and-response tags, text manipulation, and audio clips playable in voice channels. It also can hold tables for users, allowing for long term data storage or tracking lists.
