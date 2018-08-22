@@ -4,7 +4,7 @@
 Manages your best girl list
 
 ## Description
-A dedicated command for modifying a user's `BestGirl` list. As with the more general `!list` command, it allows for the storage of a user created table. In this case, the table is intended for listing and ranking the best female characters in any media, typically anime. While this command only shows the table, it inherits all of `list`'s subcommands for list management. The list below contains only the differences between `bestGirl` and `list`. See the page on the list command for more detailed information
+A dedicated command for modifying a user's `BestGirl` list. As with the more general `list` command, it allows for the storage of a user created table. In this case, the table is intended for listing and ranking the best female characters in any media, typically anime. While this command only shows the table, it inherits all of `list`'s subcommands for list management. The list below contains only the differences between `bestGirl` and `list`. See [the page on the list command](https://github.com/DWCamp/SuitsBot/wiki/list) for more detailed information
 
 ## Subcommands
 * `curr`, `create`, `drop`, and `use` - These subcommands have been removed
