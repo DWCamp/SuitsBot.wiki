@@ -13,13 +13,22 @@ AES
 None.
 
 ## Examples
-`!aes vaporwave` - Prints the text 'vaporwave' in the aesthetic format:
-`**V A P O R W A V E**`
-`**A**`
-`**P**`
-`**O**`
-`**R**`
-`**W**`
-`**A**`
-`**V**`
-`**E**`
+`!aes vaporwave` - Prints the text 'vaporwave' in the aesthetic format, shown below:
+
+`V A P O R W A V E`
+
+`A`
+
+`P`
+
+`O`
+
+`R`
+
+`W`
+
+`A`
+
+`V`
+
+`E`
