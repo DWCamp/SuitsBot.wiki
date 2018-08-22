@@ -1,4 +1,4 @@
-# 'help' Command
+# `help` Command
 
 ## What does it do?
 Shows a help message
