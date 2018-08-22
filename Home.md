@@ -15,8 +15,8 @@ SuitsBot contains 15 public commands:
 * **[meow](https://github.com/DWCamp/SuitsBot/wiki/meow)** - Shows a random picture of a cat using the [Random.cat service](http://random.cat/)
 * **[nasa](https://github.com/DWCamp/SuitsBot/wiki/nasa)** - Shows NASA's Astronomy Picture of The Day and its description
 * **[rand](https://github.com/DWCamp/SuitsBot/wiki/rand)** - A library of pseudorandom functions, including dice rolls and coin flips
-* **say** - Plays back stored audio clips in voice using associated keywords. If the bot is not in a voice channel with the user, it will automatically join them
-* **tag** - Allows a user or server to associate one piece of text with another, allowing for URLs, obscure unicode characters, or long text passages to be made quickly accessible
+* **[say](https://github.com/DWCamp/SuitsBot/wiki/say)** - Plays back stored audio clips in voice using associated keywords. If the bot is not in a voice channel with the user, it will automatically join them
+* **[tag](https://github.com/DWCamp/SuitsBot/wiki/tag)** - Allows a user or server to associate one piece of text with another, allowing for URLs, obscure unicode characters, or long text passages to be made quickly accessible
 * **wiki** - Searches Wikipedia for a search term, returning the opening paragraph, the full text, or specific sections
 * **wolf** - Asks Wolfram|Alpha a question
 * **[woof](https://github.com/DWCamp/SuitsBot/wiki/woof)** - Shows a random picture of a dog using the [Dog.ceo Random Dog API](https://dog.ceo/dog-api/)
