@@ -12,7 +12,7 @@ SuitsBot contains 16 public commands:
 1. **code** - Allows users to run arbitrary code in several dozen languages
 1. **hello** - The bot responds to a hello
 1. **jpeg** - Uses the [NeedsMoreJpeg website](http://needsmorejpeg.com) to hyper-compress images
-1. **list** - Allows users to create numbered lists with titles and thumbnails as well as edit existing lists
+1. **[list](https://github.com/DWCamp/SuitsBot/wiki/list)** - Allows users to create numbered lists with titles and thumbnails as well as edit existing lists
 1. **meow** - Shows a random picture of a cat using the [Random.cat service](http://random.cat/)
 1. **nasa** - Shows NASA's Astronomy Picture of The Day and its description
 1. **rand** - A library of pseudorandom functions, including dice rolls and coin flips
