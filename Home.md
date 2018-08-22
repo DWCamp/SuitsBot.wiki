@@ -5,28 +5,28 @@ SuitsBot is a Python-based Discord Bot written using the [Rapptz's Discord.py Li
 
 ## What are SuitsBot's commands?
 SuitsBot contains 16 public commands:
-1. **[help](https://github.com/DWCamp/SuitsBot/wiki/help)** - Responds with a long message explaining the bot's purpose and available commands
-1. **[aes](https://github.com/DWCamp/SuitsBot/wiki/aes)** - Takes in text below 25 characters in length and repeats it back in all-caps, bolded, printed horizontally and vertically, with spaces in between each character
-1. **[anime](https://github.com/DWCamp/SuitsBot/wiki/anime)** - Searches AniList.co's database for information about a show or character
-1. **[bestGirl](https://github.com/DWCamp/SuitsBot/wiki/bestGirl)** - A short cut to a user's 'BestGirl' list. Has all the same functionality as 'list'
-1. **code** - Allows users to run arbitrary code in several dozen languages
-1. **hello** - The bot responds to a hello
-1. **jpeg** - Uses the [NeedsMoreJpeg website](http://needsmorejpeg.com) to hyper-compress images
-1. **[list](https://github.com/DWCamp/SuitsBot/wiki/list)** - Allows users to create numbered lists with titles and thumbnails as well as edit existing lists
-1. **meow** - Shows a random picture of a cat using the [Random.cat service](http://random.cat/)
-1. **nasa** - Shows NASA's Astronomy Picture of The Day and its description
-1. **rand** - A library of pseudorandom functions, including dice rolls and coin flips
-1. **say** - Plays back stored audio clips in voice using associated keywords. If the bot is not in a voice channel with the user, it will automatically join them
-1. **tag** - Allows a user or server to associate one piece of text with another, allowing for URLs, obscure unicode characters, or long text passages to be made quickly accessible
-1. **wiki** - Searches Wikipedia for a search term, returning the opening paragraph, the full text, or specific sections
-1. **wolf** - Asks Wolfram|Alpha a question
-1. **woof** - Shows a random picture of a dog using the [Dog.ceo Random Dog API](https://dog.ceo/dog-api/)
+* **[help](https://github.com/DWCamp/SuitsBot/wiki/help)** - Responds with a long message explaining the bot's purpose and available commands
+* **[aes](https://github.com/DWCamp/SuitsBot/wiki/aes)** - Takes in text below 25 characters in length and repeats it back in all-caps, bolded, printed horizontally and vertically, with spaces in between each character
+* **[anime](https://github.com/DWCamp/SuitsBot/wiki/anime)** - Searches AniList.co's database for information about a show or character
+* **[bestGirl](https://github.com/DWCamp/SuitsBot/wiki/bestGirl)** - A short cut to a user's 'BestGirl' list. Has all the same functionality as 'list'
+* **code** - Allows users to run arbitrary code in several dozen languages
+* **hello** - The bot responds to a hello
+* **jpeg** - Uses the [NeedsMoreJpeg website](http://needsmorejpeg.com) to hyper-compress images
+* **[list](https://github.com/DWCamp/SuitsBot/wiki/list)** - Allows users to create numbered lists with titles and thumbnails as well as edit existing lists
+* **meow** - Shows a random picture of a cat using the [Random.cat service](http://random.cat/)
+* **nasa** - Shows NASA's Astronomy Picture of The Day and its description
+* **rand** - A library of pseudorandom functions, including dice rolls and coin flips
+* **say** - Plays back stored audio clips in voice using associated keywords. If the bot is not in a voice channel with the user, it will automatically join them
+* **tag** - Allows a user or server to associate one piece of text with another, allowing for URLs, obscure unicode characters, or long text passages to be made quickly accessible
+* **wiki** - Searches Wikipedia for a search term, returning the opening paragraph, the full text, or specific sections
+* **wolf** - Asks Wolfram|Alpha a question
+* **woof** - Shows a random picture of a dog using the [Dog.ceo Random Dog API](https://dog.ceo/dog-api/)
 
 SuitsBot also has several hidden commands:
-1. **dev** - Serves as a catch-all for bot developer functionality. Lists channel IDs and stored diagnostic information
-1. **join** - Joins the user in voice
-1. **preferences** - A preferences pane for modifying the bot's function without needing to restart
-1. **yiff** - Finds a random image from e621.net and posts it on a specific channel along with a randomly selected quote relating to furry culture. **WARNING** This image is almost always extremely NSFW
+* **dev** - Serves as a catch-all for bot developer functionality. Lists channel IDs and stored diagnostic information
+* **join** - Joins the user in voice
+* **preferences** - A preferences pane for modifying the bot's function without needing to restart
+* **yiff** - Finds a random image from e621.net and posts it on a specific channel along with a randomly selected quote relating to furry culture. **WARNING** This image is almost always extremely NSFW
 
 ## What else does it do?
 I'm glad you asked
