@@ -16,6 +16,7 @@ bestGirl, bestGirls, bestgirl, bestgirls, bestGrils, bestgril. bestgrils, bestGr
 
 ## Dependencies
 * **MySQL Database** - Stores all list information
+* **mysql.connector library** - Library for interfacing with MySQL database
 * **listHelper class** - Shared class with `list()` which runs all list management
 
 ## Related methods
