@@ -33,6 +33,9 @@ I'm glad you asked
 * Track the frequency of swearing for each user, purely for the sake of information
 * Provides high-fives
 
+## Why do some of the subcommands have dashes and some don't?
+It's just a personal syntax choice, but it comes down to what the subcommands do for each command. If the subcommands modify the base action, they have dashes, like command line arguments. If they are separate actions themselves, then they stand alone, like function names in a programming language. An example of a command that has dashes is the `tag` command. The subcommands `-u` and `-edit` modify _how_ the command should execute. A command without dashes is `list`. The subcommands `add` and `swap` perform entirely different functions than the base `!list` command.
+
 ## Can I steal SuitsBot?
 Of course. Individual chunks of code like individual commands or 3rd party API usage can be taken for educational or not-for-profit reasons, but please provide some form of attribution in your documentation if you copy the majority of the bot's codebase unedited or host a clone on your own server
 
