@@ -21,4 +21,4 @@ meow, cat, moew, mewo, nyaa, nyan
 * `cacheMeowURL()` - Stores the url in the MySQL database
 
 ## Examples
-* `!hello` - Says hello to the bot
+* `!meow` - Shows a picture of a cat
