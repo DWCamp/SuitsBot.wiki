@@ -1,6 +1,4 @@
-# 'anime' Command
-***
-
+# `anime` Command
 
 ## What does it do?
 Provides information about anime
