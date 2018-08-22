@@ -12,5 +12,8 @@ hello, hi, hey
 ## Dependencies
 None.
 
+## Related methods
+* `returnRandomElement()` - Used to randomize the responses
+
 ## Examples
 * `!hello` - Says hello to the bot
