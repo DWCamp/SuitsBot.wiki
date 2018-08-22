@@ -9,7 +9,7 @@ SuitsBot contains 15 public commands:
 * **[aes](https://github.com/DWCamp/SuitsBot/wiki/aes)** - Takes in text below 25 characters in length and repeats it back in all-caps, bolded, printed horizontally and vertically, with spaces in between each character
 * **[anime](https://github.com/DWCamp/SuitsBot/wiki/anime)** - Searches [AniList.co](https://anilist.co)'s database for information about a show or character
 * **[bestGirl](https://github.com/DWCamp/SuitsBot/wiki/bestGirl)** - A short cut to a user's 'BestGirl' list. Has all the same functionality as 'list'
-* **code** - Allows users to run arbitrary code in several dozen languages
+* **[code](https://github.com/DWCamp/SuitsBot/wiki/code)** - Allows users to run arbitrary code in several dozen languages
 * **[hello](https://github.com/DWCamp/SuitsBot/wiki/hello)** - The bot responds to a hello
 * **[list](https://github.com/DWCamp/SuitsBot/wiki/list)** - Allows users to create numbered lists with titles and thumbnails as well as edit existing lists
 * **[meow](https://github.com/DWCamp/SuitsBot/wiki/meow)** - Shows a random picture of a cat using the [Random.cat service](http://random.cat/)
