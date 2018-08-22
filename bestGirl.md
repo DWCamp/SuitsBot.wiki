@@ -15,8 +15,8 @@ A dedicated command for modifying a user's `BestGirl` list. As with the more gen
 bestGirl, bestGirls, bestgirl, bestgirls, bestGrils, bestgril. bestgrils, bestGril, bg, BG
 
 ## Dependencies
-* MySQL Database - Stores all list information
-* listHelper class - Shared class with `list()` which runs all list management
+* **MySQL Database** - Stores all list information
+* **listHelper class** - Shared class with `list()` which runs all list management
 
 ## Related methods
 * `dictToEmbed()` - Creates the help embed
