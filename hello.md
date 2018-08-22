@@ -10,7 +10,7 @@ When the user says hello to the bot, the bot will respond with a friendly greeti
 hello, hi, hey
 
 ## Dependencies
-None.
+* **random library** - Required by `returnRandomElement()`
 
 ## Related methods
 * `returnRandomElement()` - Used to randomize the responses
