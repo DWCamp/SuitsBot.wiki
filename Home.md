@@ -4,14 +4,13 @@
 SuitsBot is a Python-based Discord Bot written using the [Rapptz's Discord.py Library](https://github.com/Rapptz/discord.py). It's primary function is to add color to server conversations through call-and-response tags, text manipulation, and audio clips playable in voice channels. It also can hold data tables for users, allowing for long term data storage or tracking lists.
 
 ## What are SuitsBot's commands?
-SuitsBot contains 16 public commands:
+SuitsBot contains 15 public commands:
 * **[help](https://github.com/DWCamp/SuitsBot/wiki/help)** - Responds with a long message explaining the bot's purpose and available commands
 * **[aes](https://github.com/DWCamp/SuitsBot/wiki/aes)** - Takes in text below 25 characters in length and repeats it back in all-caps, bolded, printed horizontally and vertically, with spaces in between each character
 * **[anime](https://github.com/DWCamp/SuitsBot/wiki/anime)** - Searches [AniList.co](https://anilist.co)'s database for information about a show or character
 * **[bestGirl](https://github.com/DWCamp/SuitsBot/wiki/bestGirl)** - A short cut to a user's 'BestGirl' list. Has all the same functionality as 'list'
 * **code** - Allows users to run arbitrary code in several dozen languages
 * **[hello](https://github.com/DWCamp/SuitsBot/wiki/hello)** - The bot responds to a hello
-* **jpeg** - Uses the [NeedsMoreJpeg website](http://needsmorejpeg.com) to hyper-compress images
 * **[list](https://github.com/DWCamp/SuitsBot/wiki/list)** - Allows users to create numbered lists with titles and thumbnails as well as edit existing lists
 * **[meow](https://github.com/DWCamp/SuitsBot/wiki/meow)** - Shows a random picture of a cat using the [Random.cat service](http://random.cat/)
 * **[nasa](https://github.com/DWCamp/SuitsBot/wiki/nasa)** - Shows NASA's Astronomy Picture of The Day and its description
