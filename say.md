@@ -1,4 +1,4 @@
-# `list` Command
+# `say` Command
 
 ## What does it do
 Says things in voice
