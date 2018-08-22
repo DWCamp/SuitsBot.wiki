@@ -8,10 +8,11 @@ A dedicated command for modifying a user's `BestGirl` list. As with the more gen
 
 ## Subcommands
 * `curr`, `create`, `drop`, and `use` - These subcommands have been removed
-* `show <user mention>` - This subcommand now takes a user mention as a parameter and returns that user's best girl list
+* `clear` - Does not require an ID
+* `show <user mention>` - Now takes a user mention as a parameter and returns that user's best girl list
 
 ## Aliases
-bestGirl bestGirls, bestgirl, bestgirls, bestGrils, bestgril. bestgrils, bestGril, bg, BG
+bestGirl, bestGirls, bestgirl, bestgirls, bestGrils, bestgril. bestgrils, bestGril, bg, BG
 
 ## Dependencies
 * MySQL Database - Stores all list information
