@@ -1,4 +1,4 @@
-# Welcome to the SuitsBot wiki!
+# Welcome to the SuitsBot FAQ
 ***
 
 ## What is SuitsBot?
@@ -7,7 +7,7 @@ SuitsBot is a Python-based Discord Bot written using the [Rapptz's Discord.py Li
 ## What are SuitsBot's commands?
 SuitsBot contains 16 public commands:
 1. **help** - Responds with a long message explaining the bot's purpose and available commands
-1. **aes** - Takes in text below 25 characters in length and repeats it back in all-caps, bolded, printed horizontally and vertically, with spaces in between each character.
+1. **aes** - Takes in text below 25 characters in length and repeats it back in all-caps, bolded, printed horizontally and vertically, with spaces in between each character
 1. **anime** - Searches AniList.co's database for information about a show or character
 1. **bestGirl** - A short cut to a user's 'BestGirl' list. Has all the same functionality as 'list'
 1. **code** - Allows users to run arbitrary code in several dozen languages
@@ -17,21 +17,26 @@ SuitsBot contains 16 public commands:
 1. **meow** - Shows a random picture of a cat using the [Random.cat service](http://random.cat/)
 1. **nasa** - Shows NASA's Astronomy Picture of The Day and its description
 1. **rand** - A library of pseudorandom functions, including dice rolls and coin flips
-1. **tag** - Allows a user or server to associate one piece of text with another, allowing for URLs, obscure unicode characters, or long text passages to be made quickly accessible.
+1. **say** - Plays back stored audio clips in voice using associated keywords. If the bot is not in a voice channel with the user, it will automatically join them
+1. **tag** - Allows a user or server to associate one piece of text with another, allowing for URLs, obscure unicode characters, or long text passages to be made quickly accessible
 1. **wiki** - Searches Wikipedia for a search term, returning the opening paragraph, the full text, or specific sections
 1. **wolf** - Asks Wolfram|Alpha a question
 1. **woof** - Shows a random picture of a dog using the [Dog.ceo Random Dog API](https://dog.ceo/dog-api/)
-1. **say** - Plays back stored audio clips in voice using associated keywords
+
+SuitsBot also has several hidden commands:
+1. **dev** - Serves as a catch-all for bot developer functionality. Lists channel IDs and stored diagnostic information
+1. **join** - Joins the user in voice
+1. **preferences** - A preferences pane for modifying the bot's function without needing to restart
+1. **yiff** - Finds a random image from e621.net and posts it on a specific channel along with a randomly selected quote relating to furry culture. **WARNING** This image is almost always extremely NSFW
 
 ## What else does it do?
 I'm glad you asked
 * Automatically present links to subreddits when they are mentioned in chat (e.g. 'I found this on /r/programmerhumor')
 * Track the frequency of swearing for each user, purely for the sake of information
 * Provide high-fives
-* Give information useful to bot developers, like listing channel IDs
 
 ## Can I steal SuitsBot?
-Of course. Individual chunks of code like commands or API access points can be taken for educational or not-for-profit reasons, but please provide some form of attribution if you copy the majority of the bot's codebase
+Of course. Individual chunks of code like individual commands or 3rd party API usage can be taken for educational or not-for-profit reasons, but please provide some form of attribution if you copy the majority of the bot's codebase unedited
 
 ## What does this bot need to run besides its source code?
 Several things.
@@ -40,3 +45,5 @@ Several things.
 * Libraries listed in the "For commands" import section are needed for one or more of the commands
 * A MySQL database is required to hold information for _lists_, _bestGirl_, _tags_, and other commands
 * The folder of sound files is necessary for _say_, as is the opus library
+
+More information about dependancies can be found in each command's documentation
