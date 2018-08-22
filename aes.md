@@ -1,4 +1,4 @@
-# 'aes' Command
+# `aes` Command
 
 ## What does it do?
 Makes text 'A E S T H E T I C'
