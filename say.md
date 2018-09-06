@@ -4,7 +4,7 @@
 Says things in voice
 
 ## Description
-The bot will join the command issuer's voice channel (if not already in it) and play the audio clip referenced. These clips range from the soviet national anthem to Overwatch hero voice lines (Ever get that feeling of deja vu?). Two clips cannot play over each other. If all members leave a voice channel, the bot will leave as well
+Plays an audio clip in voice. If not already in the user's voice channel, the bot will automatically join the voice channel of the user issuing the command. The bot holds a list of stored audio files which can be summoned using predefined tags (the list of tags can be viewed using the `!say -ls` command). If an audio clip is currently playing, another tag cannot be started. If all users leave the audio channel the bot is in, the bot will leave as well. If the user is not in a voice channel, the command will be rejected
 
 ## Subcommands
 * `-help` - Shows the help embed
