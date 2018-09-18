@@ -16,7 +16,7 @@ meow, cat, moew, mewo, nyaa, nyan
 
 ## Related methods
 * `getMeowImageURL()` - URL pre-fetch method
-* `getJSON()` - Used by `getMeowImageURL()` to query the API
+* `get_JSON_with_GET()` - Used by `getMeowImageURL()` to query the API
 * `cacheMeowSuccessRate()` - Tracks the failure rate of the Random.cat API
 * `cacheMeowURL()` - Stores the url in the MySQL database
 
