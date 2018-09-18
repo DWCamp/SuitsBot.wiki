@@ -10,7 +10,7 @@ The bot will show a random picture of a cat, gathered from the [Random.cat](http
 meow, cat, moew, mewo, nyaa, nyan
 
 ## Dependencies
-* **MySQL Database** - Used to store the pre-fetched URL in case of a restart
+* **MySQL Database** - Used to store the pre-fetched URL in case of a restart [(See documentation)](https://github.com/DWCamp/SuitsBot/wiki/MySQL-Database)
 * **mysql.connector library** - Library for interfacing with MySQL database
 * **aiohttp library** - Used for fetching the image
 
