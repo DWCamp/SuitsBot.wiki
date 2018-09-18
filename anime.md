@@ -36,7 +36,7 @@ anime, ani, Anime, animu, aniem, anilist, AniList
 * `parseKeyValue()` - Used for parsing the key value pairs in synonym addition
 * `addSynonym()` - Adds synonym to database
 * `removeSynonym()` - Removes synonym from database
-* `postJSON()` - Retrieves data from AniList API
+* `get_JSON_with_POST()` - Retrieves data from AniList API
 * `flag()` and `report()` - Used for error handling
 
 ## Examples
