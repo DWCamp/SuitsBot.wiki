@@ -23,7 +23,7 @@ wiki, wikipedia, Wikipedia, Wiki, WIKI
 
 ## Related methods
 * `dictToEmbed()` - Creates the help embed message
-* `getJSON()` - Used to get API data from Wikipedia
+* `get_JSON_with_GET()` - Used to get API data from Wikipedia
 * `parseKeyValue()` - Separates section title and article title
 * `stripCommand()` - Needed for parsing subcommands
 * `stripHTMLTags()` - Reduces HTML clutter from extracts
