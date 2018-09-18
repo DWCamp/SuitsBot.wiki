@@ -36,7 +36,7 @@ These commands are all rejected if there is no current list. Any subcommand prov
 ls, list, lsit, l, lists
 
 ## Dependencies
-* **MySQL Database** - Stores all list information
+* **MySQL Database** - Stores all list information [(See Documentation)](https://github.com/DWCamp/SuitsBot/wiki/MySQL-Database)
 * **mysql.connector library** - Library for interfacing with MySQL database
 * **listHelper class** - In charge of list management
 * **UserList class** - Custom datatype for storing a list
