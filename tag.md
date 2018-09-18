@@ -19,7 +19,7 @@ Allows the user to pair a message or attached image with a key. These keys can t
 tag, tags, Tag, Tags
 
 ## Dependencies
-* **MySQL database** - Stores tags
+* **MySQL database** - Stores the [tags table](https://github.com/DWCamp/SuitsBot/wiki/MySQL-Database)
 * **mysql.connector library** - Used for interfacing with the MySQL database
 
 ## Related methods
