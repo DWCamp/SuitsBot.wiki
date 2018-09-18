@@ -21,16 +21,19 @@ SuitsBot contains 16 public commands:
 * **[wiki](https://github.com/DWCamp/SuitsBot/wiki/wiki)** - Searches Wikipedia for a search term, returning the opening paragraph, the full text, or specific sections
 * **[wolf](https://github.com/DWCamp/SuitsBot/wiki/wolf)** - Asks Wolfram|Alpha a question
 * **[woof](https://github.com/DWCamp/SuitsBot/wiki/woof)** - Shows a random picture of a dog using the [Dog.ceo Random Dog API](https://dog.ceo/dog-api/)
+* **[youtube](https://github.com/DWCamp/SuitsBot/wiki/youtube)** - Searches YouTube for a provided video title
 
 SuitsBot also has several hidden commands:
+* **colton** - Records the number of times that a friend of mine states that he will be forever alone. This is a personal command I included, but it serves as a good skeleton for a any general counter command
 * **dev** - Serves as a catch-all for bot developer functionality. Lists channel IDs and stored diagnostic information
 * **join** - Joins the user in voice
 * **preferences** - A preferences pane for modifying the bot's function without needing to restart
+* **yes** - Posts the ["YES! YES! YES!" JoJo's meme](https://www.youtube.com/watch?v=sq_Fm7qfRQk) in chat
 * **yiff** - Finds a random image from e621.net and posts it on a specific channel along with a randomly selected quote relating to furry culture. **WARNING** This image is almost always extremely NSFW
 
 ## What else does it do?
 I'm glad you asked
-* Automatically present links to subreddits when they are mentioned in chat (e.g. 'I found this on /r/programmerhumor')
+* Automatically detects and presents links to subreddits when they are mentioned in chat (e.g. 'I found this on /r/programmerhumor')
 * Track the frequency of swearing for each user, purely for the sake of information
 * Provides high-fives
 
