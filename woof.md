@@ -13,7 +13,7 @@ woof, dog, doggo, wof, woofer, wouef
 * **aiohttp library** - Used for fetching the image
 
 ## Related methods
-* `getJSON()` - Used to query the API
+* `get_JSON_with_GET()` - Used to query the API
 
 ## Examples
 * `!woof` - Shows a picture of a dog
