@@ -93,7 +93,7 @@ code, Code, program, exe, swift, python, java, cpp, brainfuck, golang, ide, IDE,
 
 ## Related methods
 * `dictToEmbed()` - Creates the help embed
-* `postJSON()` - Used to query JDoodle API
+* `get_JSON_with_POST()` - Used to query JDoodle API
 * `stripCommand()` - Used for parsing subcommands
 * `trimToLength()` - Keeps code printouts from exceeding length limit
 
