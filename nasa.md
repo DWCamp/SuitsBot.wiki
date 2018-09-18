@@ -13,7 +13,7 @@ nasa, NASA, APOTD, APOD, apod, apotd
 * **aiohttp library** - Used for fetching the image
 
 ## Related methods
-* `getJSON()` - Used to query NASA's API
+* `get_JSON_with_GET()` - Used to query NASA's API
 
 ## Examples
 * `!nasa` - Shows the astronomy picture of the day
