@@ -24,7 +24,7 @@ anime, ani, Anime, animu, aniem, anilist, AniList
 
 ## Dependencies
 * **aiohttp library** - Makes asynchronous REST API requests
-* **MySQL database** - Stores synonym table
+* **MySQL database** - Stores [synonym table](https://github.com/DWCamp/SuitsBot/wiki/MySQL-Database)
 * **Anime class** - Custom datatype class included in bot's main file
 * **Character class** - Custom datatype class included in bot's main file
 
