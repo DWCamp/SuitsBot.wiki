@@ -15,7 +15,7 @@ A dedicated command for modifying a user's `BestGirl` list. As with the more gen
 bestGirl, bestGirls, bestgirl, bestgirls, bestGrils, bestgril. bestgrils, bestGril, bg, BG
 
 ## Dependencies
-* **MySQL Database** - Stores all list information
+* **MySQL Database** - Stores all list information [(See documentation)](https://github.com/DWCamp/SuitsBot/wiki/MySQL-Database)
 * **mysql.connector library** - Library for interfacing with MySQL database
 * **listHelper class** - Shared class with `list()` which runs all list management
 
