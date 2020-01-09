@@ -24,7 +24,7 @@ SuitsBot contains 16 public commands:
 * **[youtube](https://github.com/DWCamp/SuitsBot/wiki/youtube)** - Searches YouTube for a provided video title
 
 SuitsBot also has several hidden commands:
-* **colton** - Records the number of times that a friend of mine states that he will be forever alone. This is a personal command I included, but it serves as a good skeleton for a any general counter command
+* **claire** - Records the number of times that a friend of mine states that he will be forever alone. This is a personal command I included, but it serves as a good skeleton for any incrementing counter command
 * **dev** - Serves as a catch-all for bot developer functionality. Lists channel IDs and stored diagnostic information
 * **join** - Joins the user in voice
 * **preferences** - A preferences pane for modifying the bot's function without needing to restart
