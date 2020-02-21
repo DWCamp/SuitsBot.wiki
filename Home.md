@@ -29,7 +29,6 @@ SuitsBot also has several hidden commands:
 * **join** - Joins the user in voice
 * **preferences** - A preferences pane for modifying the bot's function without needing to restart
 * **yes** - Posts the ["YES! YES! YES!" JoJo's meme](https://www.youtube.com/watch?v=sq_Fm7qfRQk) in chat
-* **yiff** - Finds a random image from e621.net and posts it on a specific channel along with a randomly selected quote relating to furry culture. **WARNING** This image is almost always extremely NSFW
 
 ## What else does it do?
 I'm glad you asked
