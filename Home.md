@@ -39,14 +39,14 @@ I'm glad you asked
 It's just a personal syntax choice, but it comes down to what the subcommands do for each command. If the subcommands modify the base action, they have dashes, like command line arguments. If they are separate actions themselves, then they stand alone, like function names in a programming language. An example of a command that has dashes is the `tag` command. The subcommands `-u` and `-edit` modify _how_ the command should execute. A command without dashes is `list`. The subcommands `add` and `swap` perform entirely different functions than the base `!list` command.
 
 ## Can I steal SuitsBot?
-Of course. Individual chunks of code like individual commands or 3rd party API usage can be taken for educational or not-for-profit reasons, but please provide some form of attribution in your documentation if you copy the majority of the bot's codebase unedited or host a clone on your own server
+Of course. Individual chunks of code like individual commands or 3rd party API usage can be taken for educational or not-for-profit reasons, but please provide some form of attribution in your documentation if you copy the majority of the bot's code base unedited or host a clone on your own server
 
 ## What does this bot need to run besides its source code?
 Several things.
-* A working Discord bot token in the OAuth.txt file
-* All python libraries listed in the "For core functionality" import section are required for the bot to run
-* Libraries listed in the "For commands" import section are needed for one or more of the commands
+* A `local_config.py` file stored in the config folder which contains the variables listed in `local_config.py.example` (with the appropriate values for your bot, obviously)
+* A `credentials.py` file stored in the config folder which contains the variables listed in `credentials.py.example` (again, with your bot's values)
+* All python libraries listed in the `requirements.txt` file. Some of these libraries will only be necessary for certain commands, so consult the import statements on each file if you're only reusing portions of the code.
 * A MySQL database is required to hold information for _lists_, _bestGirl_, _tags_, and other commands
-* The folder of sound files is necessary for _say_, as is the opus library
+* The folder of sound files is necessary for _say_, as is ffmpeg
 
-More information about dependancies can be found in each command's documentation
+More information about dependencies can be found in each command's documentation
