@@ -49,20 +49,6 @@ Contains the elements of each users's lists. Every list from every user is store
 
 ***
 
-## Swears
-### Description
-A user table which stores the number of swears and 
-
-### Fields
-* ID | char(18) | Null(NO)
-* Words | int(11) | Null(NO)
-* Swears | int(11) | Null(NO)
-
-### Required by
-* `!dev swears`
-
-***
-
 ## Synonyms
 ### Description
 The list of synonyms that the bot uses to convert one search to another in the `!anime` command. Each synonym has a type associated with it, so specify whether its a synonym for a show or a character, represented as the strings `ANIME` and `CHARACTER`
