@@ -12,10 +12,8 @@ A general catch-all table for storing local variables so that they survive reboo
 * Value | blob | Null(YES)
 
 ### Required by
-* `!colton`
 * `!dev playing`
 * `!meow`
-* `!yiff`
 
 ***
 
